@@ -277,31 +277,3 @@ face_recognition_flask-main/
 ## 🤝 Contributing
 This is an open-source project. Contributions are welcome!
 
-1. **Fork** the repository
-2. **Create** feature branch (`git checkout -b feature/AmazingFeature`)
-3. **Commit** changes (`git commit -m 'Add AmazingFeature'`)
-4. **Push** to branch (`git push origin feature/AmazingFeature`)
-5. **Open** Pull Request
-
-## � License
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Developer Information
-- **Last Updated**: October 4, 2025
-- **Python Version**: 3.10+
-- **Status**: ✅ Fully Functional & Production Ready
-- **Maintainer**: [Your Name]
-- **Support**: Issues and feature requests welcome
-
-## 🙏 Acknowledgments
-- OpenCV community for computer vision libraries
-- Flask development team for the web framework
-- scikit-learn for machine learning capabilities
-- Bootstrap team for responsive UI components
-
----
-
-### 📞 Support & Contact
-For technical support or feature requests, please open an issue on the repository.
-
-**Happy Coding! 🎉**
